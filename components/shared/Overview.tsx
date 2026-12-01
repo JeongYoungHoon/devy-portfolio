@@ -33,7 +33,7 @@ export default function Overview({
         {highlights.map((card) => (
           <div key={card.title} className="rounded-xl border border-zinc-200 p-4 dark:border-zinc-800">
             <p className="mb-1 text-sm font-semibold text-zinc-900 dark:text-zinc-100">{card.title}</p>
-            <p className="text-xs leading-relaxed text-zinc-600 dark:text-zinc-400">{card.body}</p>
+            <p className="whitespace-pre-line text-xs leading-relaxed text-zinc-600 dark:text-zinc-400">{card.body}</p>
           </div>
         ))}
       </div>

@@ -2,12 +2,13 @@ import type { WorkCard } from "./experience";
 
 export type Project = {
   name: string;
-  version: string | null;
-  period: string;
+  // 원본은 "기간 · 설명 · 비고"를 한 줄로 쓴다. 기간이 없는 프로젝트도 있다
+  period?: string;
   description: string;
   note?: string;
   link?: string;
-  stack: string;
+  // 개인 프로젝트 Android 앱은 공통 스택 한 줄(PERSONAL_COMMON_STACK)로 대신한다
+  stack?: string;
   accent: string;
   group: "recent" | "past";
   cards: WorkCard[];
@@ -16,153 +17,87 @@ export type Project = {
 export const PROJECTS: Project[] = [
   // ── Personal Projects ──
   {
-    name: "Appler - 앱플러 (Application + Butler)",
-    version: null,
-    period: "2026.06 ~ 현재",
-    description: "설치된 각 앱의 출석체크나 혜택 등 해야 할 일을 관리해주는 앱",
-    note: "Play Store 비공개 테스트 중",
-    stack: "Kotlin, Compose, MVVM, Retrofit2, Room, DataStore, Multi-module / Figma / Notion",
-    accent: "#34C759",
+    name: "AlterAI",
+    period: "2025.07 ~ 현재",
+    description: "Gemini API를 이용한 Gemini와의 채팅 앱",
+    accent: "#5D18D7",
     group: "recent",
     cards: [
       {
-        title: "앱별 할 일 관리 기능",
-        bullets: ["설치된 앱을 기준으로 할 일 생성 및 앱당 여러 개의 할 일 관리", "할 일 클릭 시 해당 앱으로 바로 이동하는 기능 구현"],
-      },
-      {
-        title: "푸시 알림 및 편집 기능",
         bullets: [
-          "할 일별 푸시 알림 설정 및 시간 지정 기능 구현",
-          "알림 센터, 오전/오후 알림 그룹, 연속 달성 알림 추가",
-          "홈 화면에서 할 일 바로 편집하는 기능 추가",
+          "API 키를 앱에 두지 않고 Lambda 프록시 뒤에 두고, DynamoDB로 응답 캐시",
+          "모델 목록을 원격 설정으로 관리해 앱 재배포 없이 교체",
+          "등장인물 설정, 히스토리 요약, 채팅방별 응답 분량 설정",
         ],
-      },
-      {
-        title: "리포트 탭 구현",
-        bullets: [
-          "이번 달 총 완료 수, 최근 연속 완수일(streak), 요일별 미션 완수율 차트 등 대시보드 구현",
-          "주간 완료 스탬프로 한 주간의 수행 현황을 한눈에 확인 가능",
-        ],
-      },
-      {
-        title: "백업 및 복구 기능",
-        bullets: ["로컬 데이터를 원하는 폴더에 백업하고 복구할 수 있는 기능 추가"],
       },
     ],
   },
   {
     name: "Pixaloom",
-    version: null,
     period: "2025.12 ~ 현재",
     description: "Gemini API(Nano Banana), GPT Image를 이용한 이미지 생성 앱",
-    stack: "Kotlin, Compose, MVVM, Retrofit2, Room, DataStore, Multi-module / Figma / Notion",
     accent: "#FF6B35",
     group: "recent",
     cards: [
       {
-        title: "이미지 생성 및 커스텀 옵션",
         bullets: [
-          "프로젝트 목록/설정, 이미지 생성 기능 및 커스텀 옵션 설정 구현",
-          "프롬프트 저장 기능 구현",
-          "커스텀 옵션만 선택해도 프롬프트 없이 이미지 생성 가능",
+          "모델을 바꿔도 사용자가 고른 이미지 비율이 유지되도록 구현",
+          "모델 목록을 원격 설정으로 관리해 앱 재배포 없이 새 모델 지원",
+          "옵션만 골라도 프롬프트 없이 이미지 생성",
         ],
       },
+    ],
+  },
+  {
+    name: "Appler - 앱플러 (Application + Butler)",
+    period: "2026.06 ~ 현재",
+    description: "설치된 각 앱의 출석체크나 혜택 등 해야 할 일을 관리해주는 앱",
+    accent: "#34C759",
+    group: "recent",
+    cards: [
       {
-        title: "멀티 이미지 모델 지원",
         bullets: [
-          "Nano Banana ↔ GPT Image 모델 전환 시 이미지 비율 유지 로직 구현",
-          "Remote Config 기반 모델 목록 동적 관리 및 최신 모델(Nano Banana 2·Pro, GPT Image) 지원",
+          "설치된 앱마다 할 일을 만들고, 누르면 그 앱으로 바로 이동",
+          "할 일별 알림과 연속 달성 알림, 월간·요일별 완수 리포트",
+          "로컬 백업과 복구",
         ],
-      },
-      {
-        title: "히스토리 및 UI 개선",
-        bullets: ["히스토리 리스트 완료 항목 상단 고정 및 미확인 항목 레드닷 표시", "Repository 레이어 리팩토링 및 Compose UI 개선"],
       },
     ],
   },
   {
     name: "Devy Workspace",
-    version: null,
     period: "2025.09 ~ 현재",
     description: "개인 프로젝트 티켓(노션), GitHub 상태 관리 앱",
-    stack: "Kotlin, Compose, MVVM, Retrofit2, Room, DataStore, Multi-module / Figma / Notion",
     accent: "#007AFF",
     group: "recent",
     cards: [
       {
-        title: "프로젝트 대시보드 및 작업/이슈 관리",
         bullets: [
-          "프로젝트 대시보드, 설정, 작업/이슈 카드 목록 및 상세 화면 구현",
-          "Notion API를 이용한 작업/이슈 카드 상태 변경 및 프로젝트별 커스텀 스킴 설정",
-        ],
-      },
-      {
-        title: "GitHub 연동 관리",
-        bullets: [
-          "GitHub Actions 실행 및 상태 확인, PR 목록/병합, Branch/Release 목록 조회",
-        ],
-      },
-      {
-        title: "알림 기능",
-        bullets: [
-          "DynamoDB 기반 알림 목록 기능 구현",
-          "푸시 알림 클릭 시 GitHub 탭으로 바로 이동, Workflow Run 목록 무한 스크롤 지원",
+          "Notion 티켓과 GitHub 상태를 한 앱에서 확인하고 변경",
+          "Actions 실행과 상태 확인, PR 병합",
+          "푸시 알림에서 해당 화면으로 바로 이동",
         ],
       },
     ],
   },
   {
     name: "Devy Core",
-    version: null,
     period: "2025.09 ~ 현재",
     description: "개인 프로젝트 전반에서 사용하는 공통 라이브러리 (Gradle Composite Build로 각 프로젝트에 연동)",
     link: "https://github.com/DevyMobile/devy-core-android",
-    stack: "Kotlin, Compose, Retrofit2, Multi-module / Figma",
     accent: "#8E8E93",
     group: "recent",
     cards: [
       {
-        title: "공통 모듈 개발",
         bullets: [
-          ":global — 공통 로그(DLog), 앱 버전 관리(AppVersionManager)",
-          ":core:app — 네비게이션 상태 관리(DevyAppState)",
-          ":core:core-ui — 공통 Compose Component",
-          ":foundation:datastore — DataStore 래퍼 모듈, DynamoDB 모듈",
-          "Retrofit2 + Moshi를 이용한 API Network 모듈 개발",
-        ],
-      },
-    ],
-  },
-  {
-    name: "AlterAI",
-    version: null,
-    period: "2025.07 ~ 현재",
-    description: "Gemini API를 이용한 Gemini와의 채팅 앱",
-    stack: "Kotlin, Compose, MVVM, Retrofit2, Room, DataStore, Multi-module / Figma / Notion",
-    accent: "#5D18D7",
-    group: "recent",
-    cards: [
-      {
-        title: "채팅 기능 및 등장인물 설정",
-        bullets: ["채팅 목록/설정, 채팅 기능, 등장인물(Character) 설정 구현", "히스토리 요약 및 설정/상황 프롬프트 저장 기능 구현"],
-      },
-      {
-        title: "대화 편의 기능 개선",
-        bullets: [
-          "기본 프롬프트 설정, 채팅 상세 설정 기능 추가",
-          "메시지 재전송 기능 추가",
-          "채팅방별 응답 분량·전개 주도성 설정 및 '내 인물' 채팅 지원",
-          "Remote Config 기반 모델 목록 관리 및 Notion 동기화 워크플로우 구성",
-          "API 키를 Lambda 프록시 뒤에 두고 DynamoDB로 응답 캐시",
-          "AI 생성(상황 아이디어) 기능",
+          "공통 기능을 역할별 모듈로 나눠 구성: 로그·버전 관리, 네비게이션, 공통 Compose UI, DataStore, 네트워크",
+          "개인 앱 전체가 같은 모듈을 공유",
         ],
       },
     ],
   },
   {
     name: "ChipStox",
-    version: null,
-    period: "개발 중",
     description: "모임이 자기만의 포인트를 발행해 주고받는 커뮤니티 서비스",
     stack: "Supabase / React 웹",
     accent: "#EC4899",
@@ -178,7 +113,6 @@ export const PROJECTS: Project[] = [
   // ── Past Projects ──
   {
     name: "코계부 - 암호화폐 가계부",
-    version: null,
     period: "2018.04 ~ 2018.07",
     description: "지갑 및 거래소별로 암호화폐를 관리해주는 가계부 앱",
     note: "Play Store 약 2,000회 다운로드",
@@ -206,7 +140,6 @@ export const PROJECTS: Project[] = [
   },
   {
     name: "GBiS - 군포시 버스 정보 앱",
-    version: null,
     period: "2014.10 ~ 2018.05 (Android) / 2017.01 ~ 2018.03 (iOS)",
     description: "군포시 마을버스 도착 정보 제공 앱",
     note: "Play Store 약 19,000회 다운로드",
@@ -233,7 +166,6 @@ export const PROJECTS: Project[] = [
   },
   {
     name: "아마추어 매니저",
-    version: null,
     period: "2017.07 ~ 2017.12",
     description: "아마추어 스포츠인을 위한 경기 기록/영상 제공 앱",
     stack: "Java, Swift, PHP",
@@ -252,7 +184,6 @@ export const PROJECTS: Project[] = [
   },
   {
     name: "Here I Am",
-    version: null,
     period: "2013.03 ~ 2013.12",
     description: "분실 스마트폰을 원격 제어할 수 있는 앱",
     stack: "Java, PHP",

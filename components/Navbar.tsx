@@ -2,9 +2,9 @@ import DarkModeToggle from "./DarkModeToggle";
 
 const NAV_LINKS = [
   { label: "소개", href: "#about" },
-  { label: "한눈에", href: "#overview" },
-  { label: "AI 방식", href: "#ai" },
-  { label: "실무 경험", href: "#experience" },
+  { label: "대표 사례", href: "#cases" },
+  { label: "AI 활용 방식", href: "#ai" },
+  { label: "경력별 상세", href: "#experience" },
   { label: "개인 프로젝트", href: "#projects" },
 ];
 

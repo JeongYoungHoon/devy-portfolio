@@ -8,6 +8,7 @@ type Props = {
   // 이력서 ↔ 포트폴리오 서로의 사이트 주소
   counterpart: "resume" | "portfolio";
   subtitle: string;
+  traits?: string[];
 };
 
 const LINK_CLASS =
@@ -17,7 +18,7 @@ function display(url: string) {
   return url.replace(/^https?:\/\//, "");
 }
 
-export default function ProfileHeader({ counterpart, subtitle }: Props) {
+export default function ProfileHeader({ counterpart, subtitle, traits = RESUME_PROFILE.traits }: Props) {
   const [open, setOpen] = useState(false);
   const counterpartUrl = SITE_URLS[counterpart];
 
@@ -42,7 +43,7 @@ export default function ProfileHeader({ counterpart, subtitle }: Props) {
             </a>
           </div>
           <div className="flex flex-wrap gap-2">
-            {RESUME_PROFILE.traits.map((trait) => (
+            {traits.map((trait) => (
               <span
                 key={trait}
                 className="rounded-full border border-zinc-200 px-3 py-1 text-xs text-zinc-600 dark:border-zinc-700 dark:text-zinc-400"

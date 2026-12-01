@@ -1,13 +1,30 @@
 import { RESUME_CAREERS, type Career, type CareerItem } from "@/data/resume";
 import SectionTitle from "@/components/shared/SectionTitle";
 
+// Notion 원본의 굵은 글씨(**...**)만 강조로 표시
+export function Emphasized({ text }: { text: string }) {
+  return (
+    <span>
+      {text.split("**").map((part, i) =>
+        i % 2 === 1 ? (
+          <strong key={i} className="font-semibold text-zinc-900 dark:text-zinc-100">
+            {part}
+          </strong>
+        ) : (
+          part
+        ),
+      )}
+    </span>
+  );
+}
+
 export function TaskList({ tasks }: { tasks: string[] }) {
   return (
     <ul className="space-y-1">
       {tasks.map((task) => (
         <li key={task} className="flex gap-2 text-xs leading-relaxed text-zinc-600 dark:text-zinc-400">
           <span className="mt-1.5 h-1 w-1 shrink-0 rounded-full bg-zinc-400 dark:bg-zinc-600" />
-          {task}
+          <Emphasized text={task} />
         </li>
       ))}
     </ul>
