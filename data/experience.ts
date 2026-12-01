@@ -1,5 +1,5 @@
 export type WorkCard = {
-  title: string;
+  title?: string;
   bullets: string[];
   section?: string;
 };
@@ -27,62 +27,12 @@ export const COMPANIES: Company[] = [
         stack: "Kotlin, Swift, TypeScript, React, Next.js, NestJS, Firebase, GitHub Actions",
         cards: [
           {
-            title: "본인인증(CI) 회원가입·로그인 — 서버·웹·앱 개발 (진행 중)",
+            title: "대표 사례 외에 한 일",
             bullets: [
-              "정책 설계부터 시작해, 계약 전에 할 수 있는 일과 계약 뒤에 할 일을 나눠 목업 인증으로 먼저 개발",
-              "서버 API, 웹 로그인·가입·찾기 화면, Android·iOS 웹뷰를 모두 개발",
-              "본인인증 값은 원본을 저장하지 않는 방향으로 설계",
-            ],
-          },
-          {
-            title: "Meta SDK 직접 연동과 출시",
-            bullets: [
-              "Meta 표준 이벤트를 Android·iOS에서 직접 전송, 조사·공수 산정부터 구현·QA·출시까지",
-              "출시 전 QA에서 Android 릴리스 빌드에만 광고 ID가 빠지던 문제를 찾아 해결",
-            ],
-          },
-          {
-            title: "고객 상담 진입을 카카오톡 채널 1:1 채팅으로 바꾸는 개발",
-            bullets: [
-              "외부 상담 솔루션 종료에 대비해 Android·iOS 앱의 상담 진입을 카카오톡 채널 1:1 채팅으로 바꾸는 개발을 단독 수행하고 출시",
-              "상담 진입을 한 곳으로 모으고, 피처 플래그와 앱 버전별 원격 설정으로 운영 중 바꾸고 되돌릴 수 있게 구성",
-            ],
-          },
-          {
-            title: "자체 CS 챗봇 연동과 비회원 상담 보안 설계",
-            bullets: [
-              "웹(모바일·PC·앱 웹뷰)과 Android·iOS 연동 구현",
-              "비회원 상담에서 상담 번호만으로 남의 상담을 볼 수 있는 구조를 설계 단계에서 짚어, 토큰 규약을 앱·웹·백엔드가 함께 지키게 함",
-            ],
-          },
-          {
-            title: "웹뷰 전환",
-            bullets: [
-              "전환 대상을 조사해 찜 목록을 첫 화면으로 고르고, 웹·Android·iOS·백엔드 로깅까지 개발 (출시 전)",
-              "Android·iOS가 다르게 보내던 찜 GA 이벤트를 하나의 기준으로 통일",
-            ],
-          },
-          {
-            title: "앱 품질 개선",
-            bullets: [
-              "크래시·분석 오류·웹뷰 쿠키 버그를 원인 조사부터 수정·테스트폰 검증까지 단독 처리",
-              "주문 상품이 50줄을 넘으면 주문완료 화면이 크래시하던 문제를 구매 이벤트 분할 전송으로 해결",
-              "모든 API 요청에 앱 버전 헤더를 추가해 서버가 버전별로 대응할 수 있게 함",
-            ],
-          },
-          {
-            title: "배포 파이프라인·버전 체계 개선",
-            bullets: [
-              "환경마다 버전 번호가 달라 QA·dev 빌드에 업데이트 창이 뜨던 문제 해결",
-              "스토어 업로드와 Jira 출시 처리를 분리해 수정 버전이 의도치 않게 밀리던 사고의 재발을 막음 (Android·iOS 동일 적용)",
-              "멈춘 배포 자동화 두 건의 원인을 찾아 복구",
-            ],
-          },
-          {
-            title: "앱 릴리스 운영과 QA",
-            bullets: [
-              "앱 정기 출시 3회를 QA 설계부터 스토어 심사·출시까지 직접 수행",
-              "개발자 QA(PR 전)와 릴리스 QA(출시 전)를 나눠 운영",
+              "찜 목록 화면의 웹뷰 전환과, 플랫폼마다 다르던 분석 이벤트 통일",
+              "자체 CS 챗봇을 웹·Android·iOS에 연동",
+              "스토어 업로드와 출시 처리를 분리해, 배포 때 진행 중 티켓의 버전이 밀리던 문제를 해결",
+              "Android·iOS 스토어 배포와 출시 후 모니터링 담당",
             ],
           },
         ],
@@ -90,10 +40,10 @@ export const COMPANIES: Company[] = [
     ],
   },
   {
-    company: "주식회사 카카오헬스케어 (KakaoHealthcare Corp.)",
+    company: "주식회사 카카오헬스케어(KakaoHealthcare Corp.)",
     projects: [
       {
-        name: "파스타 (PASTA)",
+        name: "파스타(PASTA)",
         period: "2024.09 ~ 2026.08",
         stack: "Kotlin, Compose, MVVM, Android App Architecture, Hilt, Retrofit2, Room, DataStore, Firebase",
         cards: [
@@ -165,7 +115,7 @@ export const COMPANIES: Company[] = [
     ],
   },
   {
-    company: "주식회사 넛지헬스케어 (NudgeHealthcare Corp.)",
+    company: "주식회사 넛지헬스케어(NudgeHealthcare Corp.)",
     projects: [
       {
         name: "타임스프레드 - 가만히 있어도 캐시 주는 돈 버는 앱",
@@ -197,7 +147,7 @@ export const COMPANIES: Company[] = [
     ],
   },
   {
-    company: "어디나 주식회사 (Adina Corp.)",
+    company: "어디나 주식회사(Adina Corp.)",
     projects: [
       {
         name: "아디나 - 남이 보는 나의 매력",

@@ -2,7 +2,7 @@ import { RESUME_CAREERS, type Career, type CareerItem } from "@/data/resume";
 import SectionTitle from "@/components/shared/SectionTitle";
 
 // Notion 원본의 굵은 글씨(**...**)만 강조로 표시
-function Emphasized({ text }: { text: string }) {
+export function Emphasized({ text }: { text: string }) {
   return (
     <span>
       {text.split("**").map((part, i) =>
