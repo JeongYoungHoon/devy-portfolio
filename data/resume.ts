@@ -17,16 +17,16 @@ export const RESUME_PROFILE = {
   ],
 };
 
-// 포트폴리오는 Notion 포트폴리오 원본(2026-11-13)을 따른다 — 이력서(11/30 개편본)와 소개 박스가 다르다
+// 포트폴리오 최상단 소개 칩 — 세 번째 칩은 이력서와 달리 쉼표 없이 둔다
 export const PORTFOLIO_TRAITS = [
   "🚀 Android 시니어 개발자 · 실무 8년",
-  "✨ 새로운 것에 도전하는 것을 즐김",
+  "🤖 모든 업무를 AI와 함께, 판단과 승인은 직접",
   "🗣️ 커뮤니케이션을 중시하고 소통하는 것에 대한 거부감이 없음",
 ];
 
-// 이력서·포트폴리오 하단 "Updated At" — 각 Notion 원본의 갱신일과 맞춘다
+// 이력서·포트폴리오 하단 "Updated At" — 각 원본의 갱신일과 맞춘다
 export const RESUME_UPDATED_AT = "2026-11-30";
-export const PORTFOLIO_UPDATED_AT = "2026-11-13";
+export const PORTFOLIO_UPDATED_AT = "2026-12-01";
 
 export type IntroPoint = { label: string; text: string };
 
@@ -48,28 +48,6 @@ export const RESUME_INTRO: { headline: string; points: IntroPoint[] } = {
     {
       label: "AI에 맡길 일과 직접 할 일을 나눔",
       text: "모든 업무를 Claude Code 세션으로 진행. 구현·조사·문서 초안은 AI에 맡기고, 우선순위와 설계 결정, 병합·출시 승인은 직접 함.",
-    },
-  ],
-};
-
-export const PORTFOLIO_INTRO: { headline: string; points: IntroPoint[] } = {
-  headline: "설계부터 배포까지 직접 구축해 온 개발자",
-  points: [
-    {
-      label: "경력",
-      text: "카카오헬스케어, 넛지헬스케어, 어디나. Compose와 MVI/MVVM 기반 앱 개발, Java 레거시를 유지하며 Kotlin으로 전환.",
-    },
-    {
-      label: "처음부터 만든 경험",
-      text: "기획부터 인프라·앱까지 맡아 서비스를 제로베이스로 구축.",
-    },
-    {
-      label: "지금은 기능 하나를 끝까지",
-      text: "아몬즈랩에서 Android·iOS·웹과 서버 일부까지 맡음. 본인인증 가입·로그인을 서버부터 앱까지 개발 중, 앱 정기 출시 3회 직접 수행.",
-    },
-    {
-      label: "AI 도구를 개발 흐름에 포함",
-      text: "Claude Code 세션을 저장소별로 운영하고, 결과 검증과 병합·출시 승인은 직접 수행.",
     },
   ],
 };
@@ -138,49 +116,6 @@ export const RESUME_SKILLS: SkillGroup[] = [
 ];
 
 // 포트폴리오 Core Skills — Notion 포트폴리오 원본(2026-11-13) 그대로
-export const PORTFOLIO_SKILLS: SkillGroup[] = [
-  {
-    category: "Android",
-    items: [
-      "Kotlin",
-      "Java",
-      "Compose",
-      "Coroutine",
-      "Flow",
-      "Retrofit2",
-      "MVI/MVVM",
-      "Room",
-      "DataStore",
-      "Multi-module Architecture",
-      "Android App Architecture",
-    ],
-  },
-  {
-    category: "iOS",
-    items: ["Swift", "UIKit", "Xcode (약 3년 - 회사 경력 약 2년, 개인 개발자 약 1년)"],
-  },
-  {
-    category: "Web",
-    items: ["TypeScript", "React", "Next.js"],
-  },
-  {
-    category: "AI Productivity",
-    items: ["Claude Code (멀티 세션 운영)", "Gemini"],
-  },
-  {
-    category: "Collaboration Tools",
-    items: ["Slack", "Jira", "Figma", "Zeplin", "Notion", "Google Chat", "Google Docs"],
-  },
-  {
-    category: "Database Tools",
-    items: ["Firebase Realtime Database", "AWS DynamoDB", "MySQL", "SQLite"],
-  },
-  {
-    category: "DevOps & Back-End",
-    items: ["NestJS", "AWS", "Firebase", "GitHub Actions (CI/CD)", "PHP", "MySQL"],
-  },
-];
-
 export type CareerItem = {
   title: string;
   period?: string;
