@@ -1,13 +1,14 @@
 import ProfileHeader from "@/components/shared/ProfileHeader";
 import Overview from "@/components/shared/Overview";
-import AiMethod from "@/components/shared/AiMethod";
 import ResumeIntro from "@/components/sections/resume/ResumeIntro";
 import ResumeSkills from "@/components/sections/resume/ResumeSkills";
 import ResumeCareer from "@/components/sections/resume/ResumeCareer";
 import ResumePersonal from "@/components/sections/resume/ResumePersonal";
 import ResumeOther from "@/components/sections/resume/ResumeOther";
+import LabeledList from "@/components/sections/resume/LabeledList";
 import UpdatedAt from "@/components/shared/UpdatedAt";
-import { RESUME_HIGHLIGHTS, RESUME_TIMELINE } from "@/data/overview";
+import { RESUME_AI_USAGE, RESUME_HIGHLIGHTS, RESUME_TIMELINE, RESUME_WORK_STYLE } from "@/data/overview";
+import { RESUME_UPDATED_AT } from "@/data/resume";
 
 export default function ResumePage() {
   return (
@@ -17,11 +18,12 @@ export default function ResumePage() {
         <ResumeIntro />
         <Overview title="경력 한눈에" timeline={RESUME_TIMELINE} highlights={RESUME_HIGHLIGHTS} />
         <ResumeSkills />
-        <AiMethod variant="resume" />
+        <LabeledList title={RESUME_AI_USAGE.title} lines={RESUME_AI_USAGE.lines} />
+        <LabeledList title={RESUME_WORK_STYLE.title} lines={RESUME_WORK_STYLE.lines} />
         <ResumeCareer />
         <ResumePersonal />
         <ResumeOther />
-        <UpdatedAt />
+        <UpdatedAt date={RESUME_UPDATED_AT} />
       </div>
     </main>
   );
