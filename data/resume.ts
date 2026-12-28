@@ -25,8 +25,8 @@ export const PORTFOLIO_TRAITS = [
 ];
 
 // 이력서·포트폴리오 하단 "Updated At" — 각 원본의 갱신일과 맞춘다
-export const RESUME_UPDATED_AT = "2026-11-30";
-export const PORTFOLIO_UPDATED_AT = "2026-12-01";
+export const RESUME_UPDATED_AT = "2026-12-28";
+export const PORTFOLIO_UPDATED_AT = "2026-12-28";
 
 export type IntroPoint = { label: string; text: string };
 
@@ -139,11 +139,14 @@ export const RESUME_CAREERS: Career[] = [
         tasks: [
           "휴대폰 본인인증 기반 회원가입·로그인·계정 찾기를 서버 API부터 웹 화면, Android·iOS 앱까지 설계·구현",
           "앱과 웹이 함께 쓰는 웹뷰 브리지 규약을 설계해, 웹이 앱보다 먼저 배포돼도 안전하게 동작하도록 함",
-          "상품 상세와 찜 목록 화면의 웹뷰 전환을 웹·Android·iOS에 구현",
-          "새 웹 배포 뒤 앱 웹뷰가 깨지는 문제를 원인부터 찾아 웹·Android·iOS에서 수정",
-          "웹뷰 프로세스가 죽으면 Android 앱이 함께 종료되던 문제를 복구 처리로 수정",
+          "상품 상세·찜 목록·장바구니 화면의 웹뷰 전환을 웹·Android·iOS에 구현하고, 필요한 서버 API도 구현",
+          "새 웹 배포 뒤 앱 웹뷰가 깨지는 문제를 원인부터 찾아 웹·Android·iOS에서 수정하고, 웹뷰 프로세스가 죽으면 Android 앱이 함께 종료되던 문제도 복구 처리로 수정",
           "Meta 광고 이벤트 직접 연동을 Android·iOS에 구현하고, 릴리스 빌드에서만 광고 ID가 빠지는 문제를 출시 전에 찾아 해결",
-          "자체 CS 챗봇을 웹·Android·iOS에 연동",
+          "자체 CS 상담 시스템 개발. 챗봇을 웹·Android·iOS에 연동하고, 상담원 콘솔과 브랜드 상담, 상담사 권한, 상담 통계, 답변 앱 푸시를 구현",
+          "MD가 기획전 노출을 어드민에서 직접 바꾸는 기능을 기획·디자인부터 서버 API, 어드민 화면까지 구현",
+          "친구 초대 링크의 추천인 코드가 앱 설치 뒤에도 이어지도록 링크 서버와 앱 처리를 구현",
+          "쿠폰 링크로 쿠폰이 발급되지 않거나 두 번 발급되던 문제를 웹과 iOS에서 원인별로 수정",
+          "원격 설정을 받지 못한 기기에서 출시 전 기능이 켜지던 문제를 Android·iOS에서 수정",
           "Android·iOS 스토어 배포와 출시 후 모니터링 담당",
         ],
       },
@@ -202,12 +205,12 @@ export const RESUME_CAREERS: Career[] = [
   },
   {
     company: "(주) 어디나",
-    period: "2018.06 ~ 2021.10",
-    type: "정규직 · 3년 5개월",
+    period: "2018.06 ~ 2021.09",
+    type: "정규직 · 3년 4개월",
     items: [
       {
         title: "아디나 Development Lead / 모바일 개발",
-        period: "2020.01 ~ 2021.10",
+        period: "2020.01 ~ 2021.09",
         tasks: [
           "서비스를 제로베이스로 구축. 기획 단계부터 참여해 요구사항 정의와 일정 리딩",
           "DB 스키마, API 명세, 요구사항 명세, Process Flow 설계",

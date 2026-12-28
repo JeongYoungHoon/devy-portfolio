@@ -8,7 +8,7 @@ export const RESUME_TIMELINE: TimelineRow[] = [
   { period: "2026.09 ~ 현재", company: "아몬즈랩", role: "Android · iOS · Web 개발 (백엔드 일부 포함)" },
   { period: "2023.11 ~ 2026.08", company: "카카오헬스케어", role: "파스타 Android 개발 · MoodTake Android 파트 리더" },
   { period: "2021.11 ~ 2023.10", company: "넛지헬스케어", role: "타임스프레드 Android 개발 리딩" },
-  { period: "2018.06 ~ 2021.10", company: "어디나", role: "아디나 Development Lead / 모바일 개발" },
+  { period: "2018.06 ~ 2021.09", company: "어디나", role: "아디나 Development Lead / 모바일 개발" },
   { period: "2014.01 ~ 2018.06", company: "개인 사업자 (제이)", role: "앱 다수 개발·출시" },
 ];
 
