@@ -29,8 +29,13 @@ export const COMPANIES: Company[] = [
           {
             title: "대표 사례 외에 한 일",
             bullets: [
-              "찜 목록 화면의 웹뷰 전환과, 플랫폼마다 다르던 분석 이벤트 통일",
-              "자체 CS 챗봇을 웹·Android·iOS에 연동",
+              "찜 목록·장바구니 화면의 웹뷰 전환과 필요한 서버 API, 웹뷰 공통 오류 화면 구현, 플랫폼마다 다르던 분석 이벤트 통일",
+              "자체 CS 상담 시스템 개발. 챗봇을 웹·Android·iOS에 연동하고, 상담원 콘솔과 브랜드 상담, 상담사 권한, 상담 통계, 답변 앱 푸시를 구현",
+              "친구 초대 링크의 추천인 코드가 앱 설치 뒤에도 이어지도록 링크 서버와 앱 처리를 구현",
+              "쿠폰 링크로 쿠폰이 발급되지 않거나 두 번 발급되던 문제와, 받을 수 없는 쿠폰이 상품 상세의 최저가에 반영되던 문제를 수정",
+              "원격 설정을 받지 못한 기기에서 출시 전 기능이 켜지던 문제를 Android·iOS에서 수정",
+              "결제수단이 없는 주문서를 열면 Android 앱이 종료되던 문제를 수정",
+              "모바일 웹에서 창을 연 채 뒤로 가면 이전 화면으로 넘어가던 문제를 창만 닫히도록 수정",
               "스토어 업로드와 출시 처리를 분리해, 배포 때 진행 중 티켓의 버전이 밀리던 문제를 해결",
               "Android·iOS 스토어 배포와 출시 후 모니터링 담당",
             ],
@@ -52,10 +57,12 @@ export const COMPANIES: Company[] = [
             bullets: ["기존 혈당 알림 정책 변경 및 설정 UX 개선", "혈당 구간별 개별 알림음으로 구분할 수 있도록 개선"],
           },
           {
-            title: "푸드샷 다중 이미지 업로드 기능",
+            title: "푸드샷 다중 이미지 업로드 및 처리 속도 개선",
             bullets: [
               "기존 푸드샷 이미지 단일 이미지 업로드만 가능하던 불편함 개선",
               "다중 이미지 선택 및 리스트, 크롭 기능 구현으로 UX 개선",
+              "푸드샷 다중 이미지 선택 시 이미지 프로세싱(캐싱 처리 등)을 병렬 로직으로 변경해 속도를 최대 3배 개선",
+              "이미지 프로세싱 병렬 로직 변경으로 인한 OOM 방지를 위한 병렬 최대 개수 제한 로직",
             ],
           },
           {
@@ -70,22 +77,13 @@ export const COMPANIES: Company[] = [
             ],
           },
           {
-            title: "Asleep SDK 연동을 통한 수면 측정 기능 추가",
-            bullets: ["Asleep SDK 연동 및 수면 측정 모듈 추가", "WorkManager를 통한 기상 알람 및 취침 시간 푸시 알림 기능 추가"],
-          },
-          {
-            title: "수면 측정 기능 개선",
+            title: "Asleep SDK 연동 수면 측정 기능 추가 및 안정성 개선",
             bullets: [
+              "Asleep SDK 연동 및 수면 측정 모듈 추가",
+              "WorkManager를 통한 기상 알람 및 취침 시간 푸시 알림 기능 추가",
               "수면 측정 중 화면이 딥링크 등으로 다른 화면으로 이탈되지 않도록 구현",
               "수면 측정 Foreground Service를 멀티 프로세스로 변경하여 안정성 향상",
               "앱 재실행 시 수면 측정 중인 경우 수면 측정 중 화면으로 이동하도록 로직 구현",
-            ],
-          },
-          {
-            title: "푸드샷 다중 이미지 프로세싱 속도 개선",
-            bullets: [
-              "푸드샷 다중 이미지 선택 시 이미지 프로세싱(캐싱 처리 등)을 병렬 로직으로 변경해 속도를 최대 3배 개선",
-              "이미지 프로세싱 병렬 로직 변경으로 인한 OOM 방지를 위한 병렬 최대 개수 제한 로직",
             ],
           },
         ],
@@ -151,20 +149,20 @@ export const COMPANIES: Company[] = [
     projects: [
       {
         name: "아디나 - 남이 보는 나의 매력",
-        period: "2020.01 ~ 2021.10",
+        period: "2020.01 ~ 2021.09",
         cards: [
           {
-            section: "Development Lead · AWS, PHP, MySQL, AdobeXD · 2020.01~2021.10",
+            section: "Development Lead · AWS, PHP, MySQL, AdobeXD · 2020.01~2021.09",
             title: "데이터베이스 설계 및 API 명세",
             bullets: ["서비스 요구사항에 맞는 데이터베이스 테이블 스키마 기획", "API 명세 및 요구사항 명세 문서 규정"],
           },
           {
-            section: "Development Lead · AWS, PHP, MySQL, AdobeXD · 2020.01~2021.10",
+            section: "Development Lead · AWS, PHP, MySQL, AdobeXD · 2020.01~2021.09",
             title: "UX 기획 및 프로세스 플로우 설계",
             bullets: ["상황과 용도, 요구사항에 맞는 UX 기획 및 전반적인 Process Flow 기획"],
           },
           {
-            section: "Development Lead · AWS, PHP, MySQL, AdobeXD · 2020.01~2021.10",
+            section: "Development Lead · AWS, PHP, MySQL, AdobeXD · 2020.01~2021.09",
             title: "AWS 인프라 안정화",
             bullets: [
               "데이터베이스 서버 안정화를 위한 AWS RDS 다중 AZ 적용",
@@ -172,22 +170,22 @@ export const COMPANIES: Company[] = [
             ],
           },
           {
-            section: "Development Lead · AWS, PHP, MySQL, AdobeXD · 2020.01~2021.10",
+            section: "Development Lead · AWS, PHP, MySQL, AdobeXD · 2020.01~2021.09",
             title: "서버 개발 업무 분담",
             bullets: ["서버 개발자의 업무 부담을 줄이기 위한 API 개발 분담"],
           },
           {
-            section: "Android & iOS · Kotlin, Swift, Firebase · 2020.03~2021.10",
+            section: "Android & iOS · Kotlin, Swift, Firebase · 2020.03~2021.09",
             title: "푸시 알림 및 인앱결제 구현",
             bullets: ["FCM을 이용한 푸시 알림 구현", "InApp Billing 4.0 / InApp Purchase 구현"],
           },
           {
-            section: "Android & iOS · Kotlin, Swift, Firebase · 2020.03~2021.10",
+            section: "Android & iOS · Kotlin, Swift, Firebase · 2020.03~2021.09",
             title: "실시간 채팅 기능 구현",
             bullets: ["Firebase Realtime Database를 이용한 실시간 채팅 기능 구현"],
           },
           {
-            section: "Android & iOS · Kotlin, Swift, Firebase · 2020.03~2021.10",
+            section: "Android & iOS · Kotlin, Swift, Firebase · 2020.03~2021.09",
             title: "커스텀 UI 구현",
             bullets: [
               "UI 디자인에 맞는 View 구현을 위한 오픈소스 라이브러리 코드 분석 및 구현",
