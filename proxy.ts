@@ -9,13 +9,13 @@ export function proxy(request: NextRequest) {
     return NextResponse.next();
   }
 
-  // portfolio.jdevy.com → /portfolio
+  // portfolio.jdevy.dev → /portfolio
   if (hostname.startsWith("portfolio.")) {
     url.pathname = `/portfolio${url.pathname === "/" ? "" : url.pathname}`;
     return NextResponse.rewrite(url);
   }
 
-  // resume.jdevy.com → /resume
+  // resume.jdevy.dev → /resume
   if (hostname.startsWith("resume.")) {
     url.pathname = `/resume${url.pathname === "/" ? "" : url.pathname}`;
     return NextResponse.rewrite(url);

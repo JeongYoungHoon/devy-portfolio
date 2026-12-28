@@ -1,6 +1,6 @@
 export const SITE_URLS = {
-  resume: "https://resume.jdevy.com",
-  portfolio: "https://portfolio.jdevy.com",
+  resume: "https://resume.jdevy.dev",
+  portfolio: "https://portfolio.jdevy.dev",
   github: "https://github.com/JeongYoungHoon",
 };
 
